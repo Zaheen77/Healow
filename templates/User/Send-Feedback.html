@@ -1,0 +1,93 @@
+{% extends 'User/index.html' %}
+{% block body %}
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<!-- Latest compiled and minified CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+    .col-md-6{
+        padding-top: 170px
+    }
+    .tr{
+        background-color: #ece1be;
+        font-family: "Cooper Black";
+        font-weight: bold;
+        font-style: italic;
+        color: #ece1be;
+    }
+    #th{
+        background-color: lightcyan;
+        color: green;
+    }
+    .rounded-table {
+        border-spacing: 0;
+        border-color: green;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+    .btn{
+        background-color: lightgreen;
+        font-style: italic;
+        color: green;
+        font-weight: bold;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .form-table {
+        background-color: rgba(255, 255, 255, 0.9);
+    }
+    .form-input {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    .form-label {
+        color: green;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body style='background-image: url("/static/assets/img/Healow6.jpg");background-size: cover;background-position: center;background-attachment: fixed;background-repeat: no-repeat;position: relative;'>
+<div class="container-fluid">
+    <div class="row" style="width: 100% ; height: 700px">
+        <div class="col-md-3"></div>
+        <div class="col-md-6" style="padding-top: 170px">
+            <form id="form1" name="form1" method="post" action="/Send_feedback_Post">
+                <table class="table table-bordered rounded-table form-table" width="200" border="1">
+                    <tr class="tr">
+                        <th id="th" scope="row">date</th>
+                        <td id="th">
+                            <label for="textfield" class="form-label"></label>
+                            <input type="date" name="textfield" id="textfield" class="form-input" required/>
+                        </td>
+                    </tr>
+                    <tr class="tr">
+                        <th id="th" scope="row">Feedback</th>
+                        <td id="th">
+                            <label for="textfield2" class="form-label"></label>
+                            <input type="text" name="textfield2" id="textfield2" class="form-input" required />
+                        </td>
+                    </tr>
+                    <tr class="tr">
+                        <th id="th" colspan="2" scope="row" style="text-align: center;">
+                            <input type="submit" name="button" id="button" class="btn" value="SEND" />
+                        </th>
+                    </tr>
+                </table>
+            </form>
+        </div>
+        <div class="col-md-3"></div>
+    </div>
+</div>
+</body>
+</html>
+{% endblock %}
